@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHRISTMAS WEAR | Winter Collection</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="snow-layer" id="snowLayer"></div>
+<header class="navbar">
+  <a href="#home" class="logo">CHRISTMAS <span>WEAR</span></a>
+  <nav><a href="#koleksiyon" data-tr="KOLEKSİYON" data-en="COLLECTION">KOLEKSİYON</a><a href="#urunler" data-tr="ÜRÜNLER" data-en="PRODUCTS">ÜRÜNLER</a><a href="#uretim" data-tr="ÜRETİM" data-en="CRAFT">ÜRETİM</a></nav>
+  <div class="controls"><div class="language"><button class="active" data-lang="tr">TR</button><i>/</i><button data-lang="en">EN</button></div><button class="theme-button" id="themeToggle"><span id="themeIcon">☾</span><span id="themeText">DARK</span></button></div>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-photo"></div><div class="hero-shade"></div>
+  <div class="hero-copy"><p class="eyebrow" data-tr="KIŞIN BÜYÜSÜ" data-en="THE MAGIC OF WINTER">KIŞIN BÜYÜSÜ</p>
+  <h1>KIŞ, <br><span>BİRLİKTE DAHA GÜZEL.</span></h1>
+  <p class="hero-desc" data-tr="Kışın sıcaklığını, yılbaşının büyüsünü ve örgünün eşsiz dokusunu keşfet." data-en="Discover the warmth of winter, the magic of Christmas and the unique texture of knitwear.">Kışın sıcaklığını, yılbaşının büyüsünü ve örgünün eşsiz dokusunu keşfet.</p>
+  <a href="#urunler" class="outline-button" data-tr="KOLEKSİYONU KEŞFET →" data-en="DISCOVER COLLECTION →">KOLEKSİYONU KEŞFET →</a></div>
+  <button class="hero-product-card" id="heroProductCard" type="button" aria-label="Ürünü incele">
+    <span class="hero-card-kicker" id="heroCardKicker">KIŞIN SEÇİMİ · 01 / 04</span>
+    <span class="hero-card-image-wrap"><img id="heroCardImage" src="" alt="Öne çıkan ürün"></span>
+    <span class="hero-card-bottom"><span><strong id="heroCardName">Nordic Reindeer</strong><small id="heroCardPrice">₺1.890</small></span><span class="hero-card-arrow">↗</span></span>
+    <span class="hero-card-progress"><i id="heroCardProgress"></i></span>
+  </button>
+  <div class="hero-foot"><span>WINTER COLLECTION 2026</span><span data-tr="KEŞFETMEK İÇİN KAYDIR ↓" data-en="SCROLL TO EXPLORE ↓">KEŞFETMEK İÇİN KAYDIR ↓</span></div>
+</section>
+
+<section class="intro-band" id="koleksiyon">
+  <div class="intro-photo"></div>
+  <div class="intro-copy"><p class="eyebrow" data-tr="BİRAZ DAHA FAZLA BÜYÜ" data-en="A LITTLE MORE MAGIC">BİRAZ DAHA FAZLA BÜYÜ</p>
+  <h2 data-tr="Soğuk günlerin <em>sıcak hikâyesi.</em>" data-en="A warm story <em>for cold days.</em>">Soğuk günlerin <em>sıcak hikâyesi.</em></h2>
+  <p data-tr="Yumuşacık örgüler, zamansız desenler ve kışın ruhunu yansıtan özel parçalar." data-en="Soft knits, timeless patterns and special pieces inspired by winter.">Yumuşacık örgüler, zamansız desenler ve kışın ruhunu yansıtan özel parçalar.</p>
+  <a href="#urunler" class="text-link" data-tr="DAHA FAZLASINI KEŞFET →" data-en="DISCOVER MORE →">DAHA FAZLASINI KEŞFET →</a></div>
+  <div class="intro-title"><p class="eyebrow" data-tr="KIŞ FAVORİLERİMİZ" data-en="WINTER FAVORITES">KIŞ FAVORİLERİMİZ</p><h2>Winter<br><em>Essentials</em></h2><p data-tr="Soğuk havalar için en sevilen parçalar." data-en="Favorite pieces for the coldest days.">Soğuk havalar için en sevilen parçalar.</p></div>
+</section>
+
+<section class="products" id="urunler">
+ <div class="products-top"><div><p class="eyebrow" data-tr="YILBAŞI KOLEKSİYONU" data-en="THE CHRISTMAS EDIT">YILBAŞI KOLEKSİYONU</p><h2 data-tr="Kışın en güzel <em>hali.</em>" data-en="The best of <em>winter.</em>">Kışın en güzel <em>hali.</em></h2></div>
+ <div class="filters"><button class="filter active" data-filter="all">TÜMÜ</button><button class="filter" data-filter="kazak">KAZAKLAR</button><button class="filter" data-filter="aksesuar">AKSESUARLAR</button><button class="filter" data-filter="kombin">KOMBİNLER</button></div></div>
+ <div class="product-grid">
+  <article class="product-card" data-category="kazak" data-name="Nordic Reindeer" data-desc="Geyik ve kar tanesi motifleriyle tasarlanmış, yumuşak dokulu yılbaşı kazağı." data-price="₺1.890"><button class="card-open"><img src="https://sweaters.com/cdn/shop/files/Ugly_X_Mas_Sweater.jpg?v=1763578588&width=1200" alt="Geyik desenli örgü kazak"><span class="tag">BEST SELLER</span><span class="zoom">＋</span></button><div class="product-meta"><div><h3>Nordic Reindeer</h3><p data-tr="Geyik Desenli Örgü Kazak" data-en="Reindeer Pattern Knit Sweater">Geyik Desenli Örgü Kazak</p></div><b>₺1.890</b></div></article>
+  <article class="product-card" data-category="kazak" data-name="Red Christmas Knit" data-desc="Kırmızı zemin üzerinde geleneksel kar tanesi ve geyik desenleri." data-price="₺2.090"><button class="card-open"><img src="https://fashn.ai/_next/image?q=98&url=https%3A%2F%2Fstatic.fashn.ai%2Fwebsite%2Fposts%2Fchristmassweater-ncs2lv.png&w=1920" alt="Kırmızı yılbaşı kazağı"><span class="tag">NEW</span><span class="zoom">＋</span></button><div class="product-meta"><div><h3>Red Christmas Knit</h3><p data-tr="Kırmızı Yılbaşı Kazağı" data-en="Red Christmas Sweater">Kırmızı Yılbaşı Kazağı</p></div><b>₺2.090</b></div></article>
+  <article class="product-card" data-category="kazak" data-name="Winter Tree" data-desc="Orman yeşili, çam ağacı ve kar tanesi desenli yumuşak örgü kazak." data-price="₺1.990"><button class="card-open"><img src="assets/winter-tree.png" alt="Orman yeşili örgü kazak"><span class="zoom">＋</span></button><div class="product-meta"><div><h3>Winter Tree</h3><p data-tr="Çam Ağacı Desenli Kazak" data-en="Christmas Tree Sweater">Çam Ağacı Desenli Kazak</p></div><b>₺1.990</b></div></article>
+  <article class="product-card" data-category="aksesuar" data-name="Cozy Winter Set" data-desc="Birbiriyle uyumlu örgü bere, atkı ve yılbaşı desenli çorap seti." data-price="₺1.290"><button class="card-open"><img src="https://art-holding.su/image/cache/catalog/new_hg/0/IMGc9c0deabbb3634c53b20f8aeec8e1b39-orig.jpg" alt="Bere atkı ve çorap seti"><span class="tag">WINTER SET</span><span class="zoom">＋</span></button><div class="product-meta"><div><h3>Cozy Winter Set</h3><p data-tr="Bere, Atkı ve Çorap Seti" data-en="Beanie, Scarf and Socks Set">Bere, Atkı ve Çorap Seti</p></div><b>₺1.290</b></div></article>
+ </div>
+</section>
+
+<section class="outfit-section"><div class="outfit-image"></div><div class="outfit-copy"><p class="eyebrow" data-tr="BİRLİKTE DAHA GÜZEL" data-en="BETTER TOGETHER">BİRLİKTE DAHA GÜZEL</p><h2 data-tr="Yılbaşı ruhunu tamamlayan <em>kombinler.</em>" data-en="Complete your winter look <em>with festive sets.</em>">Yılbaşı ruhunu tamamlayan <em>kombinler.</em></h2><p data-tr="Kazak, pantolon, bere, atkı ve çorap. Birbiriyle uyumlu parçalar tek bir görünümde buluşuyor." data-en="Sweater, trousers, beanie, scarf and socks. Coordinated winter pieces in one complete look.">Kazak, pantolon, bere, atkı ve çorap. Birbiriyle uyumlu parçalar tek bir görünümde buluşuyor.</p><a class="outline-button" href="#urunler" data-tr="KOMBİNLERİ KEŞFET →" data-en="DISCOVER THE LOOKS →">KOMBİNLERİ KEŞFET →</a></div></section>
+
+<section class="making-story" id="uretim">
+  <div class="story-heading">
+    <p class="eyebrow">FROM YARN TO STYLE</p>
+    <h2>Bir kazak nasıl <em>hayat bulur?</em></h2>
+    <p>Her iplikte başlayan, ilmek ilmek tamamlanan bir hikâye.</p>
+  </div>
+
+  <article class="story-step" data-reveal>
+    <div class="story-image">
+      <img src="https://findraclothing.com/cdn/shop/files/findra_41.jpg?v=1690886473&width=1500" alt="Yün iplikler ve örgü çalışması">
+      <span>01 / THE BEGINNING</span>
+    </div>
+    <div class="story-text">
+      <span class="story-number">01</span>
+      <p class="eyebrow">THE MATERIAL</p>
+      <h3>Her şey bir <em>iplikle</em> başlar.</h3>
+      <p>Özenle seçilen yün iplikler, renkleri ve yumuşak dokularıyla kış koleksiyonunun ilk adımını oluşturur.</p>
+    </div>
+  </article>
+
+  <article class="story-step reverse" data-reveal>
+    <div class="story-image">
+      <img src="https://cdn.shopify.com/s/files/1/0042/9477/0777/files/ito.jpg?v=1605939667" alt="Tekstil ipliklerinin hazırlanması">
+      <span>02 / YARN PREPARATION</span>
+    </div>
+    <div class="story-text">
+      <span class="story-number">02</span>
+      <p class="eyebrow">PREPARATION</p>
+      <h3>İplikler <em>hazırlanıyor.</em></h3>
+      <p>Farklı iplikler üretime uygun şekilde düzenlenir. Her renk ve doku, tasarımın karakterini oluşturur.</p>
+    </div>
+  </article>
+
+  <article class="story-step" data-reveal>
+    <div class="story-image">
+      <img src="https://static.wixstatic.com/media/aa591b_42688a3ebe1a4de7ae1ad6f58aa9d004~mv2.jpg/v1/fill/w_1600%2Ch_1100%2Cal_c%2Cq_85/aa591b_42688a3ebe1a4de7ae1ad6f58aa9d004~mv2.jpg" alt="Örgü makinesinde kumaş üretimi">
+      <span>03 / KNITTING</span>
+    </div>
+    <div class="story-text">
+      <span class="story-number">03</span>
+      <p class="eyebrow">THE TEXTURE</p>
+      <h3>İlmekler birleşir, <em>kumaş oluşur.</em></h3>
+      <p>İplikler örgü makinelerinde birbirine bağlanır. Yumuşak ve sıcak tutan kumaşın dokusu ortaya çıkar.</p>
+    </div>
+  </article>
+
+  <article class="story-step reverse" data-reveal>
+    <div class="story-image">
+      <img src="https://wearlabinc.com/cdn/shop/files/hands-line-up-fabric-into-a-sewing-machine.jpg?v=1693112750&width=1600" alt="Örgü kumaşın dikilmesi">
+      <span>04 / FINISHING</span>
+    </div>
+    <div class="story-text">
+      <span class="story-number">04</span>
+      <p class="eyebrow">THE FINAL TOUCH</p>
+      <h3>Son dokunuşlar <em>yapılıyor.</em></h3>
+      <p>Hazırlanan kumaş parçaları bir araya getirilir. Dikişler ve küçük ayrıntılar tamamlanır.</p>
+    </div>
+  </article>
+
+  <div class="story-ending" data-reveal>
+    <div class="ending-video">
+      <video class="sweater-video" autoplay muted loop playsinline preload="auto">
+        <source src="videos/christmas_sweater.webm" type="video/webm">
+      </video>
+    </div>
+
+    <div class="ending-copy">
+      <p class="eyebrow">THE MOST WONDERFUL TIME OF THE YEAR</p>
+      <h2>Ve sonunda... <em>kışa hazır.</em></h2>
+      <p>
+        Bir iplikle başlayan hikâye, ilmek ilmek tamamlandı.
+        Şimdi yılbaşı ruhunu yansıtan sıcacık tasarımın keyfini çıkar.
+      </p>
+      <a href="#urunler" class="outline-button">
+        KOLEKSİYONU KEŞFET →
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="final-section"><p class="eyebrow">THE MOST WONDERFUL TIME OF THE YEAR</p><h2 data-tr="Kışını <em>unutulmaz kıl.</em>" data-en="Make your winter <em>unforgettable.</em>">Kışını <em>unutulmaz kıl.</em></h2><a href="#urunler" class="outline-button" data-tr="KOLEKSİYONU KEŞFET →" data-en="DISCOVER COLLECTION →">KOLEKSİYONU KEŞFET →</a></section>
+</main>
+<footer><a class="logo" href="#home">CHRISTMAS <span>WEAR</span></a><p>MADE FOR COZY DAYS · WINTER COLLECTION 2026</p><p>© CHRISTMAS WEAR</p></footer>
+
+<section class="christmas-finale" id="christmasFinale">
+  <div class="christmas-scene">
+    <img src="assets/christmas-tree.png" alt="Işıkları ve süsleriyle yılbaşı ağacı">
+    <div class="christmas-caption">
+      <p class="eyebrow">CHRISTMAS WEAR</p>
+      <h2>Mutlu <em>Yıllar.</em></h2>
+      <p>Yılbaşı ruhu evinize ve kalbinize dolsun.</p>
+    </div>
+  </div>
+</section>
+
+<div class="modal" id="productModal" aria-hidden="true"><div class="modal-panel"><button class="modal-close" id="modalClose">×</button><div class="modal-photo"><img id="modalImage" alt=""></div><div class="modal-info"><p class="eyebrow">CHRISTMAS WEAR</p><h2 id="modalName"></h2><p id="modalDesc"></p><strong id="modalPrice"></strong><div class="size-label" data-tr="BEDEN SEÇİMİ" data-en="SELECT SIZE">BEDEN SEÇİMİ</div><div class="sizes"><button>S</button><button>M</button><button>L</button><button>XL</button></div><button class="add-button" data-tr="SEPETE EKLE →" data-en="ADD TO BAG →">SEPETE EKLE →</button><small>CHRISTMAS COLLECTION · WINTER EDITION</small></div></div></div>
+<script src="script.js"></script>
+</body></html>
